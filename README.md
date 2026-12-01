@@ -2,7 +2,7 @@
 
 A Python app that helps Steam's store team pick which games to feature on the front page.
 
-> A course project for MIST 4600 (Computer Programming in Business) at UGA's Terry College of Business, Fall 2026. By Mohamed Abdella.
+> A course project for MIST 4600. By Mohamed Abdella.
 
 ## Problem
 
