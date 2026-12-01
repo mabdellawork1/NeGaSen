@@ -27,7 +27,7 @@ The app answers four sub-questions with `steam_games.csv` and pandas, then combi
 2. The data loads automatically from this repository's `steam_games.csv` (Raw link). If you upload `steam_games.csv` to Colab's Files panel, the notebook uses that copy instead.
 3. Click **Runtime -> Run all**.
 
-No API key is needed: CheapShark is free and works without one. Nothing needs to be added to Colab Secrets.
+No API key is needed: CheapShark is free and works without one, so nothing needs to be added to Colab Secrets. (CheapShark only asks each app to send a descriptive `User-Agent` header, which the notebook does.)
 
 **Data:** `steam_games.csv` contains the 1,000 Steam games with the most reviews, collected March 2025. It comes from the [Steam Games Dataset on Kaggle](https://www.kaggle.com/datasets/artermiloff/steam-games-dataset) (MIT License).
 
@@ -39,21 +39,21 @@ No API key is needed: CheapShark is free and works without one. Nothing needs to
 
 | name | pct_pos_total | num_reviews_total |
 |---|---|---|
-| WEBFISHING | 98 | 51,704 |
-| Pizza Tower | 98 | 59,430 |
-| Katana ZERO | 98 | 61,243 |
-| Hades | 98 | 255,511 |
+| Stardew Valley | 98 | 733,626 |
 | People Playground | 98 | 258,453 |
+| Hades | 98 | 255,511 |
+| Vampire Survivors | 98 | 234,756 |
+| Balatro | 98 | 108,031 |
 
-**Sub-question 2:** the top-rated games with the most players
+**Sub-question 2:** the top-rated games with the most players (first 5 of the 10-game shortlist)
 
 | name | pct_pos_total | peak_ccu | owners_low |
 |---|---|---|---|
 | Stardew Valley | 98 | 67,309 | 20,000,000 |
 | Euro Truck Simulator 2 | 97 | 43,539 | 10,000,000 |
 | Terraria | 97 | 30,516 | 20,000,000 |
+| RimWorld | 97 | 27,679 | 5,000,000 |
 | Balatro | 98 | 24,326 | 2,000,000 |
-| The Binding of Isaac: Rebirth | 97 | 24,316 | 10,000,000 |
 
 **Sub-question 3:** best-selling game: **Dota 2** (Action, Strategy, Free To Play). Top genres by total owners:
 
@@ -65,19 +65,31 @@ No API key is needed: CheapShark is free and works without one. Nothing needs to
 | Free To Play | 957,800,000 | 189 |
 | RPG | 927,400,000 | 269 |
 
+**Sub-question 4:** live Steam prices from the CheapShark API for the shortlist (run on Dec 1, 2026)
+
+| name | on_sale | sale_price | percent_off |
+|---|---|---|---|
+| Stardew Valley | No | 14.99 | 0 |
+| Euro Truck Simulator 2 | No data | | |
+| Terraria | No | 9.99 | 0 |
+| RimWorld | Yes | 27.99 | 20 |
+| Balatro | No | 14.99 | 0 |
+
+("No data" means CheapShark did not answer in time; the app keeps running.)
+
 **Recommendation**
 
 ```
 NeGaSen recommends featuring these games on Steam's front page:
 
-1. Stardew Valley (98% positive reviews, 67,309 peak players, top-selling genre)
-2. Euro Truck Simulator 2 (97% positive reviews, 43,539 peak players, top-selling genre)
-3. Terraria (97% positive reviews, 30,516 peak players, top-selling genre)
-4. Balatro (98% positive reviews, 24,326 peak players, top-selling genre)
-5. The Binding of Isaac: Rebirth (97% positive reviews, 24,316 peak players, top-selling genre)
+1. RimWorld (97% positive reviews, 27,679 peak players, top-selling genre, on sale now)
+2. Stardew Valley (98% positive reviews, 67,309 peak players, top-selling genre)
+3. Euro Truck Simulator 2 (97% positive reviews, 43,539 peak players, top-selling genre)
+4. Terraria (97% positive reviews, 30,516 peak players, top-selling genre)
+5. Balatro (98% positive reviews, 24,326 peak players, top-selling genre)
 ```
 
-The sale prices in sub-question 4 change from day to day, so run the notebook to see today's deals.
+Sale prices come live from CheapShark, so they change from day to day and the ranking can change with them.
 
 ## AI Use Disclosure
 
