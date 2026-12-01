@@ -94,9 +94,9 @@ Sale prices come live from CheapShark, so they change from day to day and the ra
 
 ## AI Use Disclosure
 
-- **Tools I used:**
-- **What I asked:**
-- **What it produced:**
-- **What I changed:**
-- **What I wrote myself:**
-- **Do I understand every line?**
+- **Tools I used:**Claude
+- **What I asked:**Explain Project guidelines, make it similar to the template, write and explain the code
+- **What it produced:**It produced this read me to be similar to the template, helped create the google colab, didn't use api key from google gemini but instead suggested using Cheapshark to make things simpler, the code as well
+- **What I changed:**Didn't really change much. It wrote the correct code and explains why some codes were used.
+- **What I wrote myself:**Came up with the project idea, questions, the recommendations.
+- **Do I understand every line?** Yes I understand every line of code
