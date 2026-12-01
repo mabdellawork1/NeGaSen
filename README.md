@@ -18,8 +18,8 @@ The app answers four sub-questions with `steam_games.csv` and pandas, then combi
 |---|---|---|---|
 | 1 | **Ratings:** which games do players rate the highest? | `top_rated()` | The 30 best-rated games among games with at least 50,000 reviews |
 | 2 | **Players:** which of them have the most players? | `most_players()` | A shortlist of the 10 top-rated games with the most players online at once (`peak_ccu`) |
-| 3 | **Genres:** what genres do the best-selling games belong to? *(my own idea)* | `top_genres()` | The 5 genres with the most owners (owners stand in for sales) |
-| 4 | **Deals:** which of the picks are on sale right now? *(my own idea)* | `check_deals()` | Each shortlisted game's live Steam deal from the [CheapShark API](https://apidocs.cheapshark.com/) |
+| 3 | **Genres:** what genres do the best-selling games belong to? | `top_genres()` | The 5 genres with the most owners (owners stand in for sales) |
+| 4 | **Deals:** which of the picks are on sale right now? | `check_deals()` | Each shortlisted game's live Steam deal from the [CheapShark API](https://apidocs.cheapshark.com/) |
 
 **Recommendation:** each shortlisted game becomes a `FrontPagePick` object. Its `score()` method gives 1 point for a top-selling genre and 1 point for being on sale, and the app ranks the games by score, then by players online. The top 5 are saved to `front_page.csv`.
 
@@ -94,9 +94,9 @@ Sale prices come live from CheapShark, so they change from day to day and the ra
 
 ## AI Use Disclosure
 
-- **Tools I used:** Claude (Anthropic).
-- **What I asked:** I gave Claude the project guidelines, my proposal, and `steam_games.csv`. I asked it to build the notebook and README to match the guidelines.
-- **What it produced:** the notebook code (the four sub-question functions, the `get_deal` helper, and the `FrontPagePick` class) and a first draft of this README. Lines that use tools we did not cover in class are marked with an `# AI helped` comment that explains them.
-- **What I changed:** *[write what you changed: e.g., the review cutoff, the number of games, the wording of the text cells]*
-- **What I wrote myself:** my app idea, my one sentence, and my sub-questions (from my proposal). *[add anything else you wrote]*
-- **Do I understand every line?** *[Yes. I went through each function and can explain what every line does.]*
+- **Tools I used:**
+- **What I asked:**
+- **What it produced:**
+- **What I changed:**
+- **What I wrote myself:**
+- **Do I understand every line?**
