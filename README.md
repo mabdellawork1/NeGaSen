@@ -25,7 +25,7 @@ The app answers four sub-questions with `steam_games.csv` and pandas, then combi
 
 ## How to run it
 
-1. Open `NeGaSen.ipynb` in Google Colab, using the **Open in Colab** link at the top of the notebook.
+1. Open the notebook in Google Colab: [NeGaSen.ipynb in Colab](https://colab.research.google.com/github/mabdellawork1/NeGaSen/blob/main/NeGaSen.ipynb).
 2. The data loads automatically from this repository's `steam_games.csv` (its Raw link), so there is nothing to upload.
 3. Click **Runtime -> Run all**. Cell 5 calls CheapShark 10 times, so it takes about 15 seconds.
 
